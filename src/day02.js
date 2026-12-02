@@ -9,6 +9,7 @@ await read();
 /** @type string **/
 let data;
 
+// 00:05:21
 const partOne = () => {
     const x = data.split``;
     console.log(x);
@@ -32,6 +33,7 @@ const l = (x) => {
     return current;
 }
 
+// 00:12:31
 const partTwo = () => {
     let perms = 'roygbv'.split``.permute();
     let max = 0;
