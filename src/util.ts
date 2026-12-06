@@ -11,6 +11,7 @@ export const debug = !!Deno.args[0];
 const console_debug = console.debug;
 console.debug = (...args) => {
     if (debug) console_debug(...args);
+    return args[0]
 };
 console.dbg = console.debug;
 

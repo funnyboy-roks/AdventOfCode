@@ -199,6 +199,14 @@ export default class Vec {
         );
     }
 
+    map(f: (component: number) => number): Vec {
+        return new Vec(
+            f(this.x),
+            f(this.y),
+            f(this.z),
+        );
+    }
+
     within(min: Vec, max: Vec): boolean {
         return this.x >= min.x && this.y >= min.y && this.z >= min.z
         && this.x <= max.x && this.y <= max.y && this.z <= max.z;
