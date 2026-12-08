@@ -67,6 +67,14 @@ export default class Vec {
         );
 	}
 
+    div(val: number) {
+        return new Vec(
+            this.x / val,
+            this.y / val,
+            this.z / val,
+        );
+    }
+
 	distSq(other: Vec) {
 		return (this.x - other.x) ** 2 + (this.y - other.y) ** 2 + (this.z - other.z) ** 2;
 	}
